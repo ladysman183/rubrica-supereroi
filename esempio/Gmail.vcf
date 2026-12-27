@@ -1,0 +1,31 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Marco;Rossi;;;
+FN:Rossi Marco
+TEL;type=CELL:333-000-0001
+NOTE:amico\, moto
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Verdi;Giulia;;;
+FN:Giulia Verdi
+TEL;type=CELL:0039 333 0000003
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Conti;Alessia;;;
+FN:Alessia Conti
+TEL;type=CELL:3330000005
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Nino;Elettricista;;;
+FN:Elettricista Nino
+TEL;type=CELL:+39 333 000 0006
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Collega;Luca;;;
+FN:Luca Collega
+TEL;type=CELL:+39 333 000 0007
+END:VCARD

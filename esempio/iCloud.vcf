@@ -1,0 +1,33 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Rossi;Marco;;;
+FN:Marco Rossi
+TEL;type=CELL:+39 333 000 0001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Piero;Idraulico;;;
+FN:Idraulico Piero
+TEL;type=CELL:+39 333 000 0002
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Verdi;Giulia;;;
+FN:Giulia Verdi
+TEL;type=CELL:333 0000003
+EMAIL:giulia@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Gigi;Pizzeria Da;;;
+FN:Pizzeria Da Gigi
+TEL;type=CELL:+39 333 000 0004
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Ale;;;;
+FN:Ale
+TEL;type=CELL:+39 333 000 0005
+item1.URL:https://example.com
+item1.X-ABLabel:Sito
+END:VCARD
