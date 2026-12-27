@@ -48,6 +48,7 @@ falegnam = falegname
 murator, impresa edile = muratore
 fiorist, fioraio = fiorista
 giardin = giardiniere
+contadin, azienda agricola, agricol, fattoria, agriturismo = contadino
 piscina, bagnino = bagnino
 fabbro = fabbro
 carrozz = carrozziere
