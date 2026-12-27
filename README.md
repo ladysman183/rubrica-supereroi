@@ -1,6 +1,6 @@
 # 📱 Rubrica Supereroi per iPhone
 
-![Rubrica prima e dopo](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/rubrica.gif)
+![Rubrica prima e dopo](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/rubrica.gif)
 
 La rubrica del telefono piena di doppioni e cerchietti grigi? Questo script gratuito:
 
@@ -11,21 +11,31 @@ La rubrica del telefono piena di doppioni e cerchietti grigi? Questo script grat
 
 Lavora solo sul tuo computer: **i tuoi contatti non vengono mandati da nessuna parte**.
 
-## 🎭 Le icone (477, gratis)
+## 🎭 Le icone (612, gratis)
 
-**Mestieri e attività**: 59 mestieri, 4 versioni di ognuno
+### 👉 [Apri la galleria e scegline una](galleria/README.md)
 
-![Mestieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/icone_mestieri.jpg)
+Te ne serve **una sola**? Non devi scaricare tutto: nella galleria tocca l'icona, tieni premuto e scegli **Salva in Foto**. Poi **Contatti > Modifica > Aggiungi foto**.
 
-**Amici e parenti**: eroi, piante e personaggi
+**[🚜 Contadini](galleria/contadini.md)**
 
-![Persone](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/icone_persone.jpg)
+[![🚜 Contadini](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_contadini.jpg)](galleria/contadini.md)
 
-**Colleghi distrutti** 😂
+**[😂 Solo un pelato può capire](galleria/pelati.md)**
 
-![Colleghi](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/icone_colleghi.jpg)
+[![😂 Solo un pelato può capire](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_pelati.jpg)](galleria/pelati.md)
 
-Vuoi solo le immagini? Sono nella cartella [`icone`](icone): scaricane una e mettila a mano da **Contatti > Modifica > Aggiungi foto**.
+**[🛠️ Colleghi distrutti](galleria/colleghi.md)**
+
+[![🛠️ Colleghi distrutti](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_colleghi.jpg)](galleria/colleghi.md)
+
+**[🦸 Amici e parenti](galleria/persone.md)**
+
+[![🦸 Amici e parenti](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_persone.jpg)](galleria/persone.md)
+
+**[👷 Mestieri e attività](galleria/mestieri.md)**
+
+[![👷 Mestieri e attività](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_mestieri.jpg)](galleria/mestieri.md)
 
 ## Cosa serve
 
@@ -38,15 +48,15 @@ Pulsante verde **Code > Download ZIP**, poi apri lo ZIP.
 
 ## 2. Esporta i contatti
 
-![Elenchi](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/1_elenchi.jpg)
+![Elenchi](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/1_elenchi.jpg)
 
-![Esporta](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/2_esporta.jpg)
+![Esporta](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/2_esporta.jpg)
 
 **iPhone:** app Contatti > **Elenchi** > tieni premuto su "Tutti (iCloud)" > **Esporta**. Lascia attive le **Foto** e scegli *Salva su File*. Ripeti per Gmail, se c'è, e manda i file al computer.
 
 **Google:** da computer apri contacts.google.com > **Esporta** > **vCard**.
 
-![Copia di sicurezza](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/3_copia_di_sicurezza.jpg)
+![Copia di sicurezza](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/3_copia_di_sicurezza.jpg)
 
 > ⚠️ **Conserva questi file originali.** Sono la tua copia di sicurezza.
 
@@ -64,7 +74,7 @@ Su Windows usa `py` al posto di `python3`. Vuoi provarlo prima? Usa i contatti f
 python3 rubrica.py esempio/iCloud.vcf esempio/Gmail.vcf
 ```
 
-![Comando](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/4_comando.jpg)
+![Comando](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/4_comando.jpg)
 
 Trovi:
 
@@ -78,7 +88,7 @@ Solo unire, senza icone: aggiungi `--senza-icone`.
 
 > 🛑 **Fallo solo dopo aver salvato la copia di sicurezza.**
 
-![Svuota iCloud](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/5_svuota_icloud.jpg)
+![Svuota iCloud](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/5_svuota_icloud.jpg)
 
 1. Sull'iPhone spegni i contatti di Gmail: Impostazioni > App > Contatti > Account Contatti > Gmail. Su Google restano salvati.
 2. Se hai un Mac, togli la spunta a Contatti nelle impostazioni iCloud del Mac. La rimetti alla fine.
@@ -87,7 +97,7 @@ Solo unire, senza icone: aggiungi `--senza-icone`.
 
 ## 5. Importa la rubrica, una parte alla volta
 
-![Importa](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@daa418ce4dfca25dd3d3fc759ed427a9f11e0b6f/passi/6_importa.jpg)
+![Importa](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/6_importa.jpg)
 
 1. Premi il **+** accanto a Modifica > **Importa contatto** e scegli `Parte_01.vcf`.
 2. Aspetta e controlla il numero accanto a "Tutti i contatti": deve essere quello di `Totali.txt`, **più 1** per la tua scheda.
