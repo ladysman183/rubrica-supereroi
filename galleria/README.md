@@ -9,7 +9,7 @@ Scegline **una sola**, senza scaricare tutto:
 
 Da computer: clic sull'icona, poi tasto destro > **Salva immagine**.
 
-## [🚜 Contadini (90)](contadini.md)
+## [🚜 Contadini (92)](contadini.md)
 
 [![🚜 Contadini](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_contadini.jpg)](contadini.md)
 
@@ -25,7 +25,20 @@ Da computer: clic sull'icona, poi tasto destro > **Salva immagine**.
 
 [![🦸 Amici e parenti](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_persone.jpg)](persone.md)
 
-## [👷 Mestieri e attività (236)](mestieri.md)
+## [👷 Mestieri e attività (259)](mestieri.md)
 
 [![👷 Mestieri e attività](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_mestieri.jpg)](mestieri.md)
 
+[![👷 Altri mestieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_mestieri_nuovi.jpg)](mestieri.md)
+
+## [🩺 Medici e infermieri (88)](medici.md)
+
+[![🩺 Medici e infermieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_medici.jpg)](medici.md)
+
+## [🛵 Rider (80)](rider.md)
+
+[![🛵 Rider](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_rider.jpg)](rider.md)
+
+## [📦 Corrieri (85)](corrieri.md)
+
+[![📦 Corrieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_corrieri.jpg)](corrieri.md)

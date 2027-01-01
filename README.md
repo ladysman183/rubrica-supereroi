@@ -11,7 +11,7 @@ La rubrica del telefono piena di doppioni e cerchietti grigi? Questo script grat
 
 Lavora solo sul tuo computer: **i tuoi contatti non vengono mandati da nessuna parte**.
 
-## 🎭 Le icone (612, gratis)
+## 🎭 Le icone (890, gratis)
 
 ### 👉 [Apri la galleria e scegline una](galleria/README.md)
 
@@ -36,6 +36,20 @@ Te ne serve **una sola**? Non devi scaricare tutto: nella galleria tocca l'icona
 **[👷 Mestieri e attività](galleria/mestieri.md)**
 
 [![👷 Mestieri e attività](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/passi/icone_mestieri.jpg)](galleria/mestieri.md)
+
+[![👷 Altri mestieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_mestieri_nuovi.jpg)](galleria/mestieri.md)
+
+**[🩺 Medici e infermieri](galleria/medici.md)**
+
+[![🩺 Medici e infermieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_medici.jpg)](galleria/medici.md)
+
+**[🛵 Rider](galleria/rider.md)**
+
+[![🛵 Rider](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_rider.jpg)](galleria/rider.md)
+
+**[📦 Corrieri](galleria/corrieri.md)**
+
+[![📦 Corrieri](https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/passi/icone_corrieri.jpg)](galleria/corrieri.md)
 
 ## Cosa serve
 

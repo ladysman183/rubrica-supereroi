@@ -4,12 +4,19 @@
 
 [⬅️ Torna alla galleria](README.md)
 
+Cerchi altro? [🩺 Medici e infermieri](medici.md) · [🛵 Rider](rider.md) · [📦 Corrieri](corrieri.md)
+
 ## Albergatrice
 
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_1.jpg" width="96" alt="albergatrice 1"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_2.jpg" width="96" alt="albergatrice 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_3.jpg" width="96" alt="albergatrice 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/albergatrice/albergatrice_4.jpg" width="96" alt="albergatrice 4"></a>
+
+## Apicoltore
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/apicoltore/apicoltore_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/apicoltore/apicoltore_1.jpg" width="96" alt="apicoltore 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/apicoltore/apicoltore_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/apicoltore/apicoltore_2.jpg" width="96" alt="apicoltore 2"></a>
 
 ## Assicuratore
 
@@ -24,6 +31,8 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_2.jpg" width="96" alt="avvocato 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_3.jpg" width="96" alt="avvocato 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/avvocato/avvocato_4.jpg" width="96" alt="avvocato 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/avvocato/avvocato_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/avvocato/avvocato_5.jpg" width="96" alt="avvocato 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/avvocato/avvocato_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/avvocato/avvocato_6.jpg" width="96" alt="avvocato 6"></a>
 
 ## Bagnino
 
@@ -31,6 +40,8 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_2.jpg" width="96" alt="bagnino 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_3.jpg" width="96" alt="bagnino 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/bagnino/bagnino_4.jpg" width="96" alt="bagnino 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/bagnino/bagnino_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/bagnino/bagnino_5.jpg" width="96" alt="bagnino 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/bagnino/bagnino_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/bagnino/bagnino_6.jpg" width="96" alt="bagnino 6"></a>
 
 ## Banchiere
 
@@ -45,6 +56,13 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_2.jpg" width="96" alt="barista 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_3.jpg" width="96" alt="barista 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/barista/barista_4.jpg" width="96" alt="barista 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/barista/barista_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/barista/barista_5.jpg" width="96" alt="barista 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/barista/barista_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/barista/barista_6.jpg" width="96" alt="barista 6"></a>
+
+## Benzinaio
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/benzinaio/benzinaio_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/benzinaio/benzinaio_1.jpg" width="96" alt="benzinaio 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/benzinaio/benzinaio_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/benzinaio/benzinaio_2.jpg" width="96" alt="benzinaio 2"></a>
 
 ## Caldaie
 
@@ -60,12 +78,22 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/callcenter/callcenter_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/callcenter/callcenter_3.jpg" width="96" alt="callcenter 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/callcenter/callcenter_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/callcenter/callcenter_4.jpg" width="96" alt="callcenter 4"></a>
 
+## Calzolaio
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/calzolaio/calzolaio_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/calzolaio/calzolaio_1.jpg" width="96" alt="calzolaio 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/calzolaio/calzolaio_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/calzolaio/calzolaio_2.jpg" width="96" alt="calzolaio 2"></a>
+
 ## Cameriere
 
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_1.jpg" width="96" alt="cameriere 1"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_2.jpg" width="96" alt="cameriere 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_3.jpg" width="96" alt="cameriere 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/cameriere/cameriere_4.jpg" width="96" alt="cameriere 4"></a>
+
+## Camionista
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/camionista/camionista_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/camionista/camionista_1.jpg" width="96" alt="camionista 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/camionista/camionista_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/camionista/camionista_2.jpg" width="96" alt="camionista 2"></a>
 
 ## Capitano
 
@@ -94,13 +122,6 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_2.jpg" width="96" alt="commercialista 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_3.jpg" width="96" alt="commercialista 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/commercialista/commercialista_4.jpg" width="96" alt="commercialista 4"></a>
-
-## Corriere
-
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_1.jpg" width="96" alt="corriere 1"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_2.jpg" width="96" alt="corriere 2"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_3.jpg" width="96" alt="corriere 3"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/corriere/corriere_4.jpg" width="96" alt="corriere 4"></a>
 
 ## Dentista
 
@@ -143,6 +164,8 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_2.jpg" width="96" alt="fabbro 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_3.jpg" width="96" alt="fabbro 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fabbro/fabbro_4.jpg" width="96" alt="fabbro 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fabbro/fabbro_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fabbro/fabbro_5.jpg" width="96" alt="fabbro 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fabbro/fabbro_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fabbro/fabbro_6.jpg" width="96" alt="fabbro 6"></a>
 
 ## Falegname
 
@@ -178,6 +201,11 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_2.jpg" width="96" alt="fornaio 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_3.jpg" width="96" alt="fornaio 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/fornaio/fornaio_4.jpg" width="96" alt="fornaio 4"></a>
+
+## Fruttivendola
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fruttivendola/fruttivendola_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fruttivendola/fruttivendola_1.jpg" width="96" alt="fruttivendola 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fruttivendola/fruttivendola_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/fruttivendola/fruttivendola_2.jpg" width="96" alt="fruttivendola 2"></a>
 
 ## Gelataio
 
@@ -262,6 +290,8 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_2.jpg" width="96" alt="macellaio 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_3.jpg" width="96" alt="macellaio 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/macellaio/macellaio_4.jpg" width="96" alt="macellaio 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/macellaio/macellaio_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/macellaio/macellaio_5.jpg" width="96" alt="macellaio 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/macellaio/macellaio_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/macellaio/macellaio_6.jpg" width="96" alt="macellaio 6"></a>
 
 ## Maestra
 
@@ -269,6 +299,13 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_2.jpg" width="96" alt="maestra 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_3.jpg" width="96" alt="maestra 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/maestra/maestra_4.jpg" width="96" alt="maestra 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/maestra/maestra_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/maestra/maestra_5.jpg" width="96" alt="maestra 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/maestra/maestra_6.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/maestra/maestra_6.jpg" width="96" alt="maestra 6"></a>
+
+## Magazziniere
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/magazziniere/magazziniere_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/magazziniere/magazziniere_1.jpg" width="96" alt="magazziniere 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/magazziniere/magazziniere_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/magazziniere/magazziniere_2.jpg" width="96" alt="magazziniere 2"></a>
 
 ## Meccanico
 
@@ -276,13 +313,6 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_2.jpg" width="96" alt="meccanico 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_3.jpg" width="96" alt="meccanico 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/meccanico/meccanico_4.jpg" width="96" alt="meccanico 4"></a>
-
-## Medico
-
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_1.jpg" width="96" alt="medico 1"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_2.jpg" width="96" alt="medico 2"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_3.jpg" width="96" alt="medico 3"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/medico/medico_4.jpg" width="96" alt="medico 4"></a>
 
 ## Messicano
 
@@ -312,6 +342,11 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/notaio/notaio_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/notaio/notaio_3.jpg" width="96" alt="notaio 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/notaio/notaio_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/notaio/notaio_4.jpg" width="96" alt="notaio 4"></a>
 
+## Orologiaio
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/orologiaio/orologiaio_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/orologiaio/orologiaio_1.jpg" width="96" alt="orologiaio 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/orologiaio/orologiaio_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/orologiaio/orologiaio_2.jpg" width="96" alt="orologiaio 2"></a>
+
 ## Parrucchiera
 
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/parrucchiera/parrucchiera_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/parrucchiera/parrucchiera_1.jpg" width="96" alt="parrucchiera 1"></a>
@@ -326,12 +361,10 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pasticcera/pasticcera_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pasticcera/pasticcera_3.jpg" width="96" alt="pasticcera 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pasticcera/pasticcera_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pasticcera/pasticcera_4.jpg" width="96" alt="pasticcera 4"></a>
 
-## Pediatra
+## Pescatore
 
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_1.jpg" width="96" alt="pediatra 1"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_2.jpg" width="96" alt="pediatra 2"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_3.jpg" width="96" alt="pediatra 3"></a>
-<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/pediatra/pediatra_4.jpg" width="96" alt="pediatra 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pescatore/pescatore_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pescatore/pescatore_1.jpg" width="96" alt="pescatore 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pescatore/pescatore_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pescatore/pescatore_2.jpg" width="96" alt="pescatore 2"></a>
 
 ## Piastrellista
 
@@ -339,6 +372,11 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_2.jpg" width="96" alt="piastrellista 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_3.jpg" width="96" alt="piastrellista 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/piastrellista/piastrellista_4.jpg" width="96" alt="piastrellista 4"></a>
+
+## Pilota
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pilota/pilota_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pilota/pilota_1.jpg" width="96" alt="pilota 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pilota/pilota_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pilota/pilota_2.jpg" width="96" alt="pilota 2"></a>
 
 ## Pizzaiolo
 
@@ -354,12 +392,23 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/poliziotto/poliziotto_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/poliziotto/poliziotto_3.jpg" width="96" alt="poliziotto 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/poliziotto/poliziotto_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/poliziotto/poliziotto_4.jpg" width="96" alt="poliziotto 4"></a>
 
+## Pompiere
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pompiere/pompiere_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pompiere/pompiere_1.jpg" width="96" alt="pompiere 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pompiere/pompiere_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/pompiere/pompiere_2.jpg" width="96" alt="pompiere 2"></a>
+
 ## Postino
 
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_1.jpg" width="96" alt="postino 1"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_2.jpg" width="96" alt="postino 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_3.jpg" width="96" alt="postino 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/postino/postino_4.jpg" width="96" alt="postino 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/postino/postino_5.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/postino/postino_5.jpg" width="96" alt="postino 5"></a>
+
+## Sarta
+
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/sarta/sarta_1.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/sarta/sarta_1.jpg" width="96" alt="sarta 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/sarta/sarta_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@27ea9a399967454aac586ce7c53a927cd04505cc/icone/sarta/sarta_2.jpg" width="96" alt="sarta 2"></a>
 
 ## Solare
 
@@ -416,4 +465,3 @@
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_2.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_2.jpg" width="96" alt="veterinaria 2"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_3.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_3.jpg" width="96" alt="veterinaria 3"></a>
 <a href="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_4.jpg"><img src="https://cdn.jsdelivr.net/gh/ladysman183/rubrica-supereroi@3c8dcadee723638129a4d07fdea6cad9ac2a59a9/icone/veterinaria/veterinaria_4.jpg" width="96" alt="veterinaria 4"></a>
-
